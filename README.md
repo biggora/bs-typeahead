@@ -129,6 +129,8 @@ The old jQuery plugin is gone. The closest mapping:
 
 ## Development
 
+For the development toolchain, use Node.js 22.12+ (22.x) or 24.x with the pnpm version pinned in `package.json`.
+
 ```bash
 pnpm install
 pnpm dev          # opens the playground at http://localhost:5173
