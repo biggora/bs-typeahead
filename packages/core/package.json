@@ -30,7 +30,7 @@
   "devDependencies": {
     "happy-dom": "^21.0.4",
     "tsup": "^8.3.5",
-    "vitest": "^5.0.0"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "@floating-ui/dom": "^1.7.6"
